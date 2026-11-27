@@ -1,0 +1,17 @@
+STUDENT PERFORMANCE & ATTENDANCE SUMMARY
+=========================================
+Students analysed: 100
+Average marks: 61.53
+Average attendance: 75.60%
+Pass rate: 95.00%
+Students below 75% attendance: 51
+
+DEPARTMENT-WISE SUMMARY
+            students  avg_marks  avg_attendance  pass_count
+department                                                 
+CE                25      65.60           72.38          25
+CSE               25      62.05           77.00          24
+ECE               25      59.53           74.18          24
+ME                25      58.95           78.84          22
+
+Note: This is sample/demo data. Replace it with authorised institutional data.
